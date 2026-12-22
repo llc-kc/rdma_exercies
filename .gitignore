@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pyc
+/examples/04_grpc_metadata/metadata_pb2.py
+/examples/04_grpc_metadata/metadata_pb2_grpc.py

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package mooncake.te101;
+
+import "google/protobuf/empty.proto";
+
+service MetadataExchange {
+  rpc GetBuffer(google.protobuf.Empty) returns (BufferMetadata);
+  rpc VerifyWrite(google.protobuf.Empty) returns (google.protobuf.Empty);
+}
+
+message BufferMetadata {
+  string session = 1;
+  uint64 address = 2;
+  uint64 capacity = 3;
+}

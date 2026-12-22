@@ -1,0 +1,2 @@
+mooncake-transfer-engine==0.3.14
+grpcio-tools>=1.66,<2
