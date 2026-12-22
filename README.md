@@ -1,5 +1,7 @@
 # Mooncake TE 101
 
+Inspired by https://github.com/alogfans/RDMA101
+
 五个独立实验。实验 01 至 04 使用 Python，实验 05 使用 CUDA C++。实验 01、02 和 04 默认在 Linux 单机上使用 CPU 内存和 Mooncake TCP transport，实验 03 使用双机 RDMA 和 NVIDIA GPU，实验 05 使用两台带 NVIDIA GPU 和 mlx5 网卡的 Linux 主机。所有实验均无需启动 SGLang 或下载模型权重。
 
 | 实验 | 重点 |
